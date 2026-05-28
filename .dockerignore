@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+
+.env
+.env.local
+.env.docker
+
+otp_codes.txt
+
+.git/
+.gitignore
